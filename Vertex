@@ -1,0 +1,30 @@
+import java.util.*;
+public class Vertex
+{
+private String label;
+private ArrayList<Vertex> adjacent;
+
+}
+
+public Vertex(String name)
+{
+label = name;
+adjacent = new ArrayList<>();
+}
+
+public void addAdjacent(Vertex v)
+{
+adjacent.add(v);
+}
+
+public String getLabel()
+{
+return label;
+}
+
+public ArrayList<Vertex> getAdjacentVertices()
+{
+return adjacent;
+}
+
+
